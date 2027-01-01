@@ -11,17 +11,17 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@typescript-eslint/eslint-plugin": "^8.17.0",
-    "@typescript-eslint/parser": "^8.17.0",
-    "eslint": "^10.14.0",
-    "eslint-config-prettier": "^10.0.1",
-    "eslint-plugin-jsdoc": "^65.4.5",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-jsdoc": "^65.10.0",
     "eslint-plugin-prettier": "^5.5.7",
-    "globals": "^17.14.0",
-    "jsr": "^0.14.3",
-    "prettier": "^3.10.1",
+    "globals": "^17.15.1",
+    "jsr": "^0.16.1",
+    "prettier": "^3.10.3",
     "typescript": "^5.7.2",
-    "typescript-eslint": "^8.17.0"
+    "typescript-eslint": "^8.77.0"
   },
   "dependencies": {}
 }
